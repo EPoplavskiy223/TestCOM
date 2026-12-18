@@ -15,7 +15,7 @@ current_answer = ""
 delay = 0
 commands = {}
 
-with open("data_logs/terminal_7_2026_12_04_06_37_55.pickle", "rb") as file:
+with open(f"data_logs/{os.getenv('FILE_NAME')}", "rb") as file:
     data_pickle = pickle.load(file)
 
     for i in data_pickle:
